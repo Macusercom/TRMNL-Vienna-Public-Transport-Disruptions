@@ -13,7 +13,7 @@ custom_fields:
   name: About This Plugin
   category: travel
   field_type: author_bio
-  description: Public Transport Disruptions for Vienna (Wiener Linien) provided by the Wiener Linien API. Image loaded from wikipedia.org
+  description: Public Transport Disruptions for Vienna (Wiener Linien) provided by the Wiener Linien API.
   github_url: https://github.com/Macusercom/TRMNL-Vienna-Public-Transport-Disruptions/
 - keyname: wl_lines
   field_type: multi_string

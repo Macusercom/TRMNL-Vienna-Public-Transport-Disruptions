@@ -84,6 +84,10 @@
 {%- endcapture %}
 {% assign any_flag = any_flag | strip %}
 
+{% comment %} Wiener Linien logo, traced from images/icon.png with potrace.
+   currentColor follows the screen ink, so it also works in dark mode. {% endcomment %}
+{% capture wl_logo %}<svg class="image" viewBox="20 200 984 624" role="img" aria-label="Wiener Linien" xmlns="http://www.w3.org/2000/svg"><g transform="translate(0,1024) scale(0.1,-0.1)"><path fill="currentColor" d="M1449 7644 c-437 -327 -795 -598 -797 -602 -1 -4 579 -365 1290 -802 l1292 -795 76 3 c689 26 1261 726 1715 2099 47 142 88 265 91 273 3 8 44 -99 90 -238 397 -1196 874 -1871 1469 -2079 173 -60 66 -56 1785 -60 l1575 -3 -46 29 c-26 16 -1060 646 -2299 1400 l-2251 1371 -1598 0 -1598 0 -794 -596z M251 4771 c26 -16 1060 -646 2299 -1400 l2251 -1371 1598 0 1598 0 794 596 c437 327 795 598 797 602 1 4 -579 365 -1290 802 l-1292 795 -76 -3 c-689 -26 -1261 -726 -1715 -2099 -47 -142 -88 -265 -91 -273 -3 -8 -44 99 -90 238 -451 1359 -1015 2060 -1715 2132 -65 6 -640 10 -1608 10 l-1506 0 46 -29z"/></g></svg>{% endcapture %}
+
 <style>
   /* Secondary lines (duration, reason, empty-state hint) carry the framework's
      theme-aware ink `text--muted 1bit:text--black`, so themes and dark mode can

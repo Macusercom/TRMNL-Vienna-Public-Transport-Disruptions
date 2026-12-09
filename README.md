@@ -42,8 +42,8 @@ trmnlp serve   # http://localhost:4567
 
 Custom field values for the local server are preset in `.trmnlp.yml`, which is not uploaded to TRMNL. Note that trmnlp percent-encodes commas in the polling URL, which the Wiener Linien API reads as a single unknown line — preview one line at a time.
 
-The lint step tolerates exactly one finding: the Wiener Linien logo is embedded from Wikimedia, which answers 403 to requests from CI runners, so `trmnlp lint` always reports that image as unreachable. Any second finding fails the build.
+The Wiener Linien logo is an inline SVG defined once in `src/shared.liquid` (`wl_logo`), so the plugin loads no external images. It uses `currentColor` and follows the screen ink, including dark mode.
 
 ## Credits
 Data provided by <a href="https://www.wienerlinien.at/open-data">Wiener Linien</a>  
-Image loaded via <a href="https://www.wikipedia.org/">Wikipedia.org</a>
+Logo: Wiener Linien
